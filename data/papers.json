@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43108079",
+    "title": "An LLM-driven Chinese Corpus of Human Olfactory Descriptions and Entity Annotations.",
+    "abstract": "Language plays a pivotal role in artificial olfactory perception, serving as a crucial bridge that translates chemical stimuli into human experience. The mapping from olfactory stimuli to linguistic descriptions constitutes the foundation for modeling artificial olfaction with human-like descriptive capabilities. However, this field is currently constrained by a lack of publicly available, culturally diverse olfactory corpora, with existing datasets predominantly reflecting Western odor profiles. To address this gap, we constructed a large-scale Chinese olfactory corpus by employing a dual-iterative strategy assisted by a large language model (LLM). Beginning with an initial set of standardized descriptors and a defined annotation template, our strategy iteratively alternated between lexicon expansion and corpus refinement throughout the process. The resulting large-scale corpus of domain-relevant sentences enables the training of computational language models. A downstream olfactory semantic clustering task was performed. The result demonstrates that language model fine-tuning on the proposed corpus improves embeddings for capturing Chinese olfactory experience. Consequently, our work provides an essential foundational resource for advancing culturally inclusive models of olfactory perception.",
+    "journal": "Scientific data",
+    "publication_date": "2026 Aug 15",
+    "authors": "Yan W, He Z, Guo X, Hao R, Zuo M",
+    "doi": "10.5281/zenodo.21261901",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108079/",
+    "discovered_at": "2026-11-30T17:57:22.729581+00:00",
+    "discovered_at_display": "30 Nov 2026, 11:27 PM IST"
+  },
+  {
     "pmid": "43105765",
     "title": "Asprosin: A systemic fasting-induced adipokine with widespread physiological effects and therapeutic potential.",
     "abstract": "Asprosin, a fasting-induced adipokine derived from the C-terminal cleavage of profibrillin-1, modulates glucose homeostasis and appetite and participates in multiple physiological and pathophysiological processes. White adipose tissue is the main source of circulating asprosin, although pancreatic beta (β)-cells, salivary glands, and cartilage also produce it. Asprosin stimulates hepatic glucose release via olfactory receptor (OLFR734)-dependent G protein-cAMP-PKA signaling and promotes feeding by activating hypothalamic Agouti-related peptide (AgRP) neurons; dysregulated asprosin levels associate with obesity, insulin resistance, type 2 diabetes mellitus (T2DM), nonalcoholic fatty liver disease (NAFLD), and reproductive and cardiovascular disorders. This narrative review summarizes the discovery, sources, signaling mechanisms, systemic effects (endocrine/metabolic, gastrointestinal, nervous, cardiovascular, respiratory, reproductive, renal, musculoskeletal), and therapeutic implications of asprosin, and highlights areas where further research is needed.",
