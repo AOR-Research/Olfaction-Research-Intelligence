@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43112162",
+    "title": "Surface Fungal Succession and Quality Formation During the Fermentation of Traditional Chinese Dry-Cured Ham.",
+    "abstract": "To elucidate the effects of fermentation environments on physicochemical properties, surface fungal succession, and flavor formation in traditional dry-cured hams, 51 Jinhua ham and Xuanwei ham samples were collected at different fermentation stages. Physicochemical measurements, low-field nuclear magnetic resonance/magnetic resonance imaging (LF-NMR/MRI), electronic-nose analysis, headspace solid-phase microextraction-gas chromatography-mass spectrometry (HS-SPME-GC-MS), fungal amplicon sequencing, and meteorological records were integrated. During fermentation, moisture content, water activity (Aw), and T",
+    "journal": "Journal of food science",
+    "publication_date": "2026 Dec",
+    "authors": "Bao Z, Li P, Wang Y, Wang S, He X et al.",
+    "doi": "10.1111/1750-3841.71678",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43112162/",
+    "discovered_at": "2026-12-01T08:20:18.682681+00:00",
+    "discovered_at_display": "01 Dec 2026, 01:50 PM IST"
+  },
+  {
     "pmid": "43108079",
     "title": "An LLM-driven Chinese Corpus of Human Olfactory Descriptions and Entity Annotations.",
     "abstract": "Language plays a pivotal role in artificial olfactory perception, serving as a crucial bridge that translates chemical stimuli into human experience. The mapping from olfactory stimuli to linguistic descriptions constitutes the foundation for modeling artificial olfaction with human-like descriptive capabilities. However, this field is currently constrained by a lack of publicly available, culturally diverse olfactory corpora, with existing datasets predominantly reflecting Western odor profiles. To address this gap, we constructed a large-scale Chinese olfactory corpus by employing a dual-iterative strategy assisted by a large language model (LLM). Beginning with an initial set of standardized descriptors and a defined annotation template, our strategy iteratively alternated between lexicon expansion and corpus refinement throughout the process. The resulting large-scale corpus of domain-relevant sentences enables the training of computational language models. A downstream olfactory semantic clustering task was performed. The result demonstrates that language model fine-tuning on the proposed corpus improves embeddings for capturing Chinese olfactory experience. Consequently, our work provides an essential foundational resource for advancing culturally inclusive models of olfactory perception.",
