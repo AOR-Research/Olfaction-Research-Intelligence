@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43130481",
+    "title": "Cross-Domain Coupling in Metal Oxide Gas Sensors: Bridging Material, Field, and Computation Toward Cognitive Chemosensation.",
+    "abstract": "Electrically-transduced metal oxide (MOx) gas sensors convert analyte-surface interactions into electrical signals that link chemical environments with digital systems. Practical devices should balance fast response, low power consumption, and multicomponent gas analysis under fluctuating backgrounds. Reports document reductions in response time from minutes to seconds and in power demand from watts to microwatts, while artificial intelligence (AI)-assisted models report >95% classification accuracy. However, these gains remain dispersed across studies and have yet to converge within a sensing system. Existing reviews rarely connect material design, field modulation, and intelligent computation across the sensing chain, leaving the relationships among sensing performance, information quality, and system-level constraints underdeveloped. This review develops a cross-domain coupling framework for converting component-level gains into integrated sensing capability. It focuses on chemiresistive, field-effect transistor (FET), and solid-state electrochemical (SSE) MOx sensors, which share mass transport, interfacial reaction, and signal transduction stages. Material design is evaluated along the shared sensing pathway, whereas field modulation and intelligent computation are examined in relation to information encoding and decoding, respectively. The review evaluates material-field, field-computation, and material-computation couplings before extending them toward tri-domain coordination. This tri-domain perspective frames cognitive chemosensation, integrating perception, memory, and decision-making, as a target for real-world chemical sensing.",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "publication_date": "2026 Dec 03",
+    "authors": "Cao L, Zhang Z, Wang T, Wang W, Haick H et al.",
+    "doi": "10.1002/aisy.202200047",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43130481/",
+    "discovered_at": "2026-12-04T09:26:10.111106+00:00",
+    "discovered_at_display": "04 Dec 2026, 02:56 PM IST"
+  },
+  {
     "pmid": "43125837",
     "title": "Cultivar-dependent changes in fruit volatile profiles and odor activity following grafting in pepper (Capsicum annuum L.).",
     "abstract": "Grafting-induced changes in pepper fruit volatiles remain unclear across cultivars. Electronic-nose analysis and HS-SPME-GC-MS were used to characterize volatiles in ten pepper cultivars grown on their own roots or grafted onto a common rootstock. Electronic-nose responses showed a significant cultivar × treatment interaction (P = 0.0003), but no significant grafting main effect (P = 0.1081). Overall, 114 VOCs belonging to 11 classes were identified, with 93 and 69 detected in self-rooted and grafted fruits, respectively. Among the 18 VOCs with OAVs >1, nine showed OAVs >1 in at least three cultivar × treatment combinations and significant cultivar × treatment interactions, including IBMP, hexanal, and β-ionone, which showed high OAVs across multiple cultivars. These findings highlight cultivar-dependent and compound-specific volatile responses to grafting.",
