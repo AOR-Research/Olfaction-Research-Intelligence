@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43140326",
+    "title": "Phosphoinositide Turnover Through Phospholipase C-Gamma Regulates Draper-Dependent Engulfment in Glia.",
+    "abstract": "Glial engulfment of degenerating neuronal material is essential for nervous system development, maintenance and repair. Genome-wide association studies have identified protective variants in phospholipase C gamma 2 (PLCG2), a phosphoinositide-metabolizing enzyme, that modify Alzheimer's disease risk, but how PLCG2-dependent phosphoinositide signaling regulates glial engulfment remains unclear. Using Drosophila, we investigated the role of small wing (sl), the fly orthologue of the human phospholipase C gamma (PLCγ) genes PLCG1 and PLCG2, in glial responses to axonal injury and amyloid pathology. Glial knockdown of sl altered immune-associated transcriptional pathways and significantly delayed clearance of degenerating olfactory receptor neuron axons following axotomy. Loss of sl disrupted injury-induced phosphoinositide remodeling, resulting in elevated basal phosphatidylinositol 4,5-bisphosphate (PIP2) levels and impaired post-injury accumulation of phosphatidylinositol 3,4,5-trisphosphate (PIP3). Similar defects were observed following knockdown of the engulfment receptor Draper, placing phosphoinositide turnover downstream of Draper signaling. Simultaneous knockdown of phosphatase and tensin homolog (Pten), a lipid phosphatase that converts PIP3 to PIP2, restored phosphoinositide signaling and rescued delayed neuronal clearance in sl-deficient glia. Loss of sl also prevented injury-induced Draper upregulation and disrupted glial calcium signaling responses to axonal injury. In a model of amyloid beta 42 (Aβ42) accumulation, sl knockdown altered brain PIP2/PIP3 balance and improved survival independently of amyloid burden. Together, these findings identify PLCγ-dependent phosphoinositide turnover as a conserved regulator of Draper-mediated glial engulfment and provide mechanistic insight into how PLCG2 influences glial function and neurodegenerative disease risk.",
+    "journal": "Glia",
+    "publication_date": "2027 Feb",
+    "authors": "Storer F, Mackinnon E, Lucas-Clarke H, Maddison D, Amadio L et al.",
+    "doi": "10.1002/glia.70276",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43140326/",
+    "discovered_at": "2026-12-05T14:58:43.116159+00:00",
+    "discovered_at_display": "05 Dec 2026, 08:28 PM IST"
+  },
+  {
+    "pmid": "43140244",
+    "title": "A Noble Metal-Doped SnO2/Reduced Graphene Oxide Sensor Array with Machine Learning for Petrochemical Odor Detection.",
+    "abstract": "Rapid detection and accurate evaluation of petrochemical odors are vital to advancing intelligent industrial environmental management. However, conventional electronic noses suffer from insufficient sensitivity and selectivity for trace odorants, while often lacking accuracy in assessing human olfactory perception. In this study, we fabricate an eight-channel sensor array based on noble metal-doped SnO2 nanoparticles integrated with reduced graphene oxide (rGO) for rapid ppb-level detection of petrochemical odors at room temperature. By rationally designing the noble metal types and content, the sensor array exhibits diverse response patterns to different odorous molecules. Supported by machine learning, the array delivers 96.2% identification accuracy for eight representative odorous gases alongside reliable concentration prediction. When detecting odor emissions from three typical petrochemical production units, the support vector machine (SVM) attains an odor source tracing accuracy of 97.4%, and XGBoost enables precise odor concentration prediction with a coefficient of determination (R2) of 0.946.",
+    "journal": "ACS sensors",
+    "publication_date": "2026 Dec 04",
+    "authors": "Li H, Feng Y, Li Q, Peng J, Li W et al.",
+    "doi": "10.1021/acssensors.6c03832",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43140244/",
+    "discovered_at": "2026-12-05T14:58:43.116159+00:00",
+    "discovered_at_display": "05 Dec 2026, 08:28 PM IST"
+  },
+  {
     "pmid": "43138483",
     "title": "Theories of the canonical circuits of the cerebral cortex.",
     "abstract": "Understanding of the canonical circuitry of the hippocampus is developed by showing that if the attractor network in CA3 to associate episodic memory components is followed by a feedforward competitive network in CA1 to produce a single category, then this categorical output can be easily read by biologically plausible pattern association networks for recall to the neocortex and behavioral output to the basal ganglia. Application of this rule for the utility of an attractor network followed by a competitive network leads to a theory of the neocortex in which the superficial layer 2/3 pyramidal cells operate as an attractor network, and the deep layer 5 pyramidal cells act in part as a competitive network to recode the signals for use as backprojections for memory recall and for behavioral output to the striatum. Application to olfactory pyriform cortex leads to a theory that the anterior pyriform cortex operates as an attractor network to associate olfactory receptor-encoded components, and the posterior pyriform cortex operates as a competitive network to produce categorized outputs for behavioral output via the striatum. Predictions of these unifying theories of the cerebral cortex are made and are supported by experimental evidence.",
