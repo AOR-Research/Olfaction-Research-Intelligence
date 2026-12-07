@@ -1,5 +1,65 @@
 [
   {
+    "pmid": "43146465",
+    "title": "Integrating Bimetallic ZIF-8(Zn@Co) with Noniridescent Photonic Architectures for Visual and Reversible Organic Vapor Sensing.",
+    "abstract": "Rapid and on-site detection of volatile organic compounds (VOCs) is critical for environmental monitoring, industrial safety, and public health. Conventional analytical techniques, though sensitive, rely on expensive instrumentation and complex procedures that hinder real-time visual monitoring. Photonic crystal (PC)-based colorimetric sensors offer an attractive alternative by translating chemical adsorption into visually perceptible color changes. However, their practical application is often constrained by angle-dependent iridescence and insufficient reversibility. To overcome these limitations, we leveraged the unique structural features of the flexible metal-organic framework ZIF-8(Zn@Co) to construct a noniridescent PC sensing coating that integrates reversible adsorption with optical signal transduction. The microporous channels of ZIF-8(Zn@Co) provide size selectivity and enrichment toward organic vapor molecules, while the framework flexibility, enabled by linker rotation, allows reversible adsorption-desorption cycles, ensuring excellent cycling stability. We systematically investigated the tunability of structural colors, the sensing responses toward various organic vapors, and the underlying mechanisms. The resulting PC coatings exhibited sensitive, stable, and reversible colorimetric responses to organic vapors with circularity, making them promising candidates for visible VOC sensing.",
+    "journal": "ACS applied materials & interfaces",
+    "publication_date": "2026 Dec 07",
+    "authors": "Tian A, Guo Y, Luo S, Tan H, Jin J et al.",
+    "doi": "10.1021/acsami.6c17919",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43146465/",
+    "discovered_at": "2026-12-07T18:01:28.357853+00:00",
+    "discovered_at_display": "07 Dec 2026, 11:31 PM IST"
+  },
+  {
+    "pmid": "43146062",
+    "title": "Temporal and residential variability of PM",
+    "abstract": "Residential air-monitoring campaigns can confound spatial contrasts with temporal variability when sites are sampled during different periods or when chemical measurements are collected only once. We conducted a community-engaged hybrid monitoring campaign in Beaumont and Port Arthur, Texas, USA, combining continuous residential fine particulate matter (PM",
+    "journal": "Air quality, atmosphere, & health",
+    "publication_date": "2026",
+    "authors": "Lu T, Iyanda A, Jones C, Kelley H, Chang CF et al.",
+    "doi": "10.5194/amt-11-291-2018",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43146062/",
+    "discovered_at": "2026-12-07T18:01:28.357853+00:00",
+    "discovered_at_display": "07 Dec 2026, 11:31 PM IST"
+  },
+  {
+    "pmid": "43145980",
+    "title": "A Scalable Photonic Nose Based on Corona Phase Molecular Recognition.",
+    "abstract": "Artificial olfaction remains fundamentally constrained by the difficulty of systematically expanding molecular recognition diversity without increasingly complex channel-specific functionalization and fabrication. In this study, we present the Scalable Nanosensor Interface for Fragrance Fingerprinting (SNIFF), a photonic nose that expands chemical sensing space through sequence-encoded corona phase molecular recognition (CoPhMoRe) on near-infrared (NIR)-fluorescent single-walled carbon nanotubes (SWCNTs). Distinct single-stranded DNA (ssDNA) sequences spontaneously assemble onto a common SWCNT scaffold through a non-covalent process, generating diverse corona phases that create distinct molecular recognition interfaces. Rather than requiring distinct functionalization strategies for individual sensing channels, SNIFF scales molecular recognition by simply modulating the ssDNA sequence, offering a theoretically unlimited design space for sensing interfaces. An 18-channel SNIFF array generated distinct fluorescence fingerprints for eight gas analytes and successfully discriminated 20 commercial odor mixtures. Increasing the number of sensing channels led to an increase in effective sensing dimensionality and improved classification accuracy, demonstrating the importance of scalable sensor libraries in artificial olfaction. Density functional theory (DFT) calculations elucidated the molecular basis of CoPhMoRe, revealing that sequence-defined corona phases create distinct analyte-binding environments that govern charge-transfer-driven fluorescence responses. SNIFF provides a general framework for engineering scalable molecular recognition interfaces toward complex chemical systems.",
+    "journal": "Advanced materials (Deerfield Beach, Fla.)",
+    "publication_date": "2026 Dec 07",
+    "authors": "Yoon M, Lee S, Cho J, Park SM, Lee S et al.",
+    "doi": "10.1002/adma.75997",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145980/",
+    "discovered_at": "2026-12-07T18:01:28.357853+00:00",
+    "discovered_at_display": "07 Dec 2026, 11:31 PM IST"
+  },
+  {
+    "pmid": "43145932",
+    "title": "RpadOR31 Mediates Methyl Salicylate Recognition and Repellent Responses in Rhopalosiphum padi.",
+    "abstract": "Methyl salicylate (MeSA), a prominent herbivore-induced plant volatile (HIPV), exerts strong repellent activity against the globally important cereal aphid Rhopalosiphum padi. However, the peripheral olfactory molecular mechanisms governing MeSA recognition in this pest remain poorly understood. In this study, we integrated electrophysiology, transcriptomics, and RNA interference (RNAi) to characterize the molecular basis of MeSA sensing. Electrophysiological assays showed that olfactory receptor neurons housed in the sixth antennal segment of the placoid sensilla exhibited pronounced MeSA sensitivity. RpadOR31 was identified as a highly responsive odorant receptor (OR) with a narrow tuning profile toward MeSA through expression-guided receptor screening and functional characterization in Xenopus oocytes. In vivo, RNAi-mediated knockdown of RpadOR31 significantly attenuated MeSA-evoked electrophysiological activity and abolished aphid repellent behavioral responses to MeSA. Overall, these findings elucidate the RpadOR31-MeSA olfactory axis and identify a specific molecular target for developing eco-friendly odorant agents for aphid management.",
+    "journal": "Journal of agricultural and food chemistry",
+    "publication_date": "2026 Dec 07",
+    "authors": "Yan B, Zhao Y, Wang Y, Xu Y, Sui M et al.",
+    "doi": "10.1021/acs.jafc.6c13851",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145932/",
+    "discovered_at": "2026-12-07T18:01:28.357853+00:00",
+    "discovered_at_display": "07 Dec 2026, 11:31 PM IST"
+  },
+  {
+    "pmid": "43145552",
+    "title": "Olfactory receptors are expressed in neurons of sensilla on the tarsi of the desert locust Schistocerca gregaria.",
+    "abstract": "The desert locust Schistocerca gregaria can form destructive swarms of millions of individuals, causing enormous agricultural and economic damage. Locust behaviors are largely driven by chemosensory cues. In insects, including S. gregaria, the function of odorant receptors (ORs) in odor detection by neurons of chemosensory sensilla on the antennae has been extensively demonstrated. ORs are heteromeric ligand-gated cation channels formed by a ligand-binding ORx subunit and the odorant receptor co-receptor, ORCO. Various studies have revealed ORx and ORCO transcripts also in other parts of the insect body, including the tarsi. The biological relevance of OR-expressing cells apart from the antenna is still largely elusive. As a first step to elucidate the functional implication(s) of \"extra-antennal\" OR-positive cells in S. gregaria, we aimed at identifying olfactory receptor proteins in other tissues. RT-PCR analyses revealed ORCO transcripts in various locust body parts, including the tarsi. In the following, we focused on the tarsi as behaviorally very important chemosensory appendages in most insects comprising various yet functionally largely uncharacterized sensilla types in S. gregaria. Employing fluorescence immunohistochemistry on tarsal sections with antibodies against ORCO and a neuronal marker, we could clearly locate ORCO protein expression to clusters of neurons of basiconic sensilla and the large neuron housed in canal sensilla. Moreover, RNA analyses identified a number of ORx types in tarsal tissue. Together, our findings indicate the expression of ORs in neurons of distinct tarsal sensilla types of S. gregaria, suggesting an OR-mediated chemosensory function of these cells and sensilla.",
+    "journal": "Insect science",
+    "publication_date": "2026 Dec 06",
+    "authors": "Feige ND, Krüger S, Fleischer J, Krieger J",
+    "doi": "10.1111/1744-7917.70405",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43145552/",
+    "discovered_at": "2026-12-07T18:01:28.357853+00:00",
+    "discovered_at_display": "07 Dec 2026, 11:31 PM IST"
+  },
+  {
     "pmid": "43143394",
     "title": "Integrated sensory and metabolomic profiling of flavor characteristics in Huangjincha 520 green and black teas.",
     "abstract": "Huangjincha 520 (HJC520) is a newly selected Huangjincha tea line with potential for developing distinctive green and black tea products. However, its sensory and metabolomic flavor characteristics remain insufficiently characterized. Here, HJC520 was compared with Huangjincha 1 (HJC1) as the reference cultivar. Sensory evaluation, electronic nose/tongue analysis, HS-SPME-GC-MS/MS, UHPLC-MS/MS, relative odor activity value (rOAV) analysis, and correlation analysis were integrated to characterize the aroma and taste profiles of HJC520 green tea (HJC520G) and black tea (HJC520B). HJC520G exhibited a fresh-sweet floral-fruity aroma, whereas HJC520B showed more pronounced floral and fruity notes on a sweet-aroma background, together with higher umami and richness responses. Overall, HJC520 was characterized by a prominent fresh-sweet floral-fruity aroma and a mellow umami-rich taste. Volatile analysis detected and annotated 1538 volatile compounds. Among them, 18 and 26 candidate aroma-associated volatile compounds were prioritized based on differential abundance, odor descriptors, semi-quantitative contents, and relative rOAV information; 11 of these compounds showed statistical associations with major aroma attributes. Representative compounds included benzeneacetaldehyde, α-ionone, (Z,Z)-3,6-nonadienal, and (E,E)-2,4-undecadienal. In the non-volatile metabolome, 3117 metabolites were detected and annotated, among which 36 were significantly upregulated in both HJC520G and HJC520B. Further correlation analysis prioritized 12 non-volatile metabolites statistically associated with E-tongue taste responses, including maltitol, cyanidin 3,5-O-diglucoside, Glu-Asn-Asn, (+)-gallocatechin, and methyl caffeate. The characteristic flavor of HJC520 may be jointly associated with candidate aroma-associated volatile compounds and candidate non-volatile metabolites statistically associated with E-tongue responses, indicating its potential for developing distinctive green and black tea products.",
