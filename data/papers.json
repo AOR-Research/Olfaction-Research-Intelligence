@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43163140",
+    "title": "AI-powered electronic noses: advances in machine learning for food quality and sensory assessment.",
+    "abstract": "Electronic noses (e-noses) are devices that mimic the human olfactory system through arrays of gas sensors associated with pattern recognition algorithms to detect, identify, and quantify volatile organic compounds (VOCs) for food quality assessment. Despite the growing application of Artificial Intelligence (AI) and Machine Learning (ML) to enhance e-nose systems, there is limited understanding of how they perform across different food categories. This review summarizes findings from 106 studies published between 2010 and 2026, investigating AI-driven e-nose systems for quality and sensory assessment across dairy, meat, seafood, beverages, fruits, and processed foods. We evaluate the performance of supervised algorithms such as Support Vector Machines (SVM), Random Forest (RF), and Artificial Neural Networks (ANN) alongside Deep Learning (DL) approaches such as transfer learning (TL), Convolutional Neural Networks (CNNs), focusing on classification accuracy, spoilage detection, authenticity testing, and flavor profiling. The reviewed literature consistently shows that ML integration significantly improves odor pattern recognition and reduces reliance on human sensory panels, with deep learning models showing particular strengths in handling high-dimensional sensor data. However, challenges like sensor drift, dataset variability, and limited model generalization remain barriers to wider development. This review highlights the need for standardized datasets and more robust TL approaches to advance e-nose technology toward reliable real-world food safety applications.",
+    "journal": "Frontiers in artificial intelligence",
+    "publication_date": "2026",
+    "authors": "Paulson GM, Zidhiq AP, Wijayasekara K, Rana SS",
+    "doi": "10.3389/frai.2026.1904306",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43163140/",
+    "discovered_at": "2026-12-10T21:43:09.603970+00:00",
+    "discovered_at_display": "11 Dec 2026, 03:13 AM IST"
+  },
+  {
+    "pmid": "43160113",
+    "title": "Artificial intelligence-optimized and easy-to-assemble olfactory sensing array for detection of fungus-infected maize.",
+    "abstract": "Artificial olfactory sensors show promise for food quality detection, yet their application is hindered by complex fabrication and insufficient flexibility. To address these issues, this study proposed an easy-to-assemble olfactory sensing array (OSA) using a supermacroporous (SMP) hydrogel and Ce-UiO-66-F₄ metal-organic framework (MOF). By optimizing the mass ratio of sodium alginate to polyvinyl alcohol (2:1), an SMP hydrogel substrate with an engineering compressive stress exceeding 1 MPa was prepared. Ce-UiO-66-F₄ MOF enhanced dye loading, driven by dye-framework interactions that are characteristic of the fluorinated chemical environment. The 25-unit full array achieved an independent test accuracy of 93.3% across three infection levels. Using an improved sine-cosine algorithm coupled with MobileNetV3 (ISCA-MobileNetV3), the physical OSA was reduced from 25 to 6 units while retaining useful discrimination performance, and the streamlined OSA could be manually assembled within 30 s. This strategy improved fabrication efficiency while maintaining detection performance, offering a feasible pathway for practical food safety monitoring.",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 03",
+    "authors": "Qu M, Zhu H, Qin Y, An C, Zheng S et al.",
+    "doi": "10.1016/j.foodchem.2026.152507",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160113/",
+    "discovered_at": "2026-12-10T21:43:09.603970+00:00",
+    "discovered_at_display": "11 Dec 2026, 03:13 AM IST"
+  },
+  {
     "pmid": "43157393",
     "title": "Isolating local, background, and meteorological contributors to urban air pollution using wavelet decomposition of multi-pollutant sensor network data in Los Angeles, CA.",
     "abstract": "A multi-pollutant sensor network measuring methane (CH",
