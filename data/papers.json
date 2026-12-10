@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43157393",
+    "title": "Isolating local, background, and meteorological contributors to urban air pollution using wavelet decomposition of multi-pollutant sensor network data in Los Angeles, CA.",
+    "abstract": "A multi-pollutant sensor network measuring methane (CH",
+    "journal": "Environmental research communications",
+    "publication_date": "2026 Jul",
+    "authors": "Frischmon C, Ramirez V, Lu-Jones B, Parks R, Shamasunder B et al.",
+    "doi": "10.1088/2515-7620/ae7f00",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43157393/",
+    "discovered_at": "2026-12-10T02:02:33.593428+00:00",
+    "discovered_at_display": "10 Dec 2026, 07:32 AM IST"
+  },
+  {
+    "pmid": "43156406",
+    "title": "Identifying potential exhaled breath volatile organic compound markers for the detection of acceleration induced loss of consciousness (G-LOC).",
+    "abstract": "Acceleration-induced loss of consciousness (G-LOC) remains a critical threat to high-performance aircraft pilots, primarily driven by cerebral hypoperfusion and subsequent hypoxia. Current physiological monitoring systems fail to reliably identify or predict these events. This narrative review explores the potential of exhaled breath volatile organic compound (VOC) analysis as a non-invasive, real-time monitoring solution for G-LOC detection. The pathophysiology of G-LOC, encompassing acute cerebral hypoxia, oxidative stress, lipid peroxidation, and distinct hemodynamic shifts, could produce measurable alterations in breath VOC profiles, although this has not yet been demonstrated during G-LOC itself. Candidate biomarkers derived from hypoxia research include isoprene, which reflects acute hemodynamic changes, alongside oxidative stress and lipid peroxidation products such as pentanal, 4-butyrolactone, and pentane. To effectively monitor these volatile signatures, the selection of analytical platforms must balance sensitivity, specificity, and operational feasibility. This review evaluates current technologies, proposing a multi-tiered approach: Gas Chromatography-Mass Spectrometry (GC-MS) for comprehensive biomarker discovery, Selected Ion Flow Tube-Mass Spectrometry (SIFT-MS) and Proton Transfer Reaction-Mass Spectrometry (PTR-MS) for targeted, real-time validation, and Electronic Nose (E-Nose) systems as a potential, yet unvalidated, option for portable in-flight deployment. However, the current evidence is indirect, derived mainly from min-long hypoxia exposures rather than from the seconds-long hypoperfusion of G-LOC, and it remains unknown whether a G-LOC-related volatile signal reaches exhaled breath quickly enough to allow detection, let alone prediction. We therefore outline the main knowledge gaps and propose a stepwise research roadmap to address them.",
+    "journal": "Frontiers in psychology",
+    "publication_date": "2026",
+    "authors": "Grishanova P, Rossin A, Sladkevich S, Gur I",
+    "doi": "10.1016/j.aca.2017.09.021",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43156406/",
+    "discovered_at": "2026-12-10T02:02:33.593428+00:00",
+    "discovered_at_display": "10 Dec 2026, 07:32 AM IST"
+  },
+  {
     "pmid": "43147587",
     "title": "Fungal Volatile Emissions as Insect Semiochemicals: From Biosynthesis to Applied Utility in Pest Management.",
     "abstract": "Fungal volatile organic compounds (fVOCs) constitute an ecologically pervasive yet underappreciated source of semiochemicals that shape insect behaviour across trophic levels. While plant- and insect-derived volatiles have long dominated insect chemical ecology, growing evidence shows that fungi, including yeasts and filamentous species, produce diverse volatile bouquets that directly mediate insect behaviour in complex ecological interactions. This review synthesises current understanding of fVOCs from mechanistic, ecological and applied perspectives, highlighting their biochemical origins, ecological functions and translational potential. The biosynthetic pathways underlying major classes of fungal volatiles are examined alongside the environmental and biotic factors that shape their highly plastic emission profiles. The molecular and sensory mechanisms governing insect detection of microbial volatiles are then considered, emphasising conserved olfactory receptor systems responsive to widely distributed metabolites and emerging evidence for more specialised fVOC reception pathways. Ecological roles are integrated across trophic scales, including food and oviposition site selection, fungal-insect mutualisms, pathogen and toxin avoidance, and tri-trophic signalling among plants, herbivores and natural enemies. Collectively, this synthesis highlights the long-standing ecological importance of fVOCs in multitrophic interactions and their potential for development within sustainable pest and vector management.",
