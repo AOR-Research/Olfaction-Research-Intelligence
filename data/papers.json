@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43167383",
+    "title": "From odor recognition to pore opening in a mosquito ionotropic receptor.",
+    "abstract": "",
+    "journal": "Nature structural & molecular biology",
+    "publication_date": "2026 Dec 10",
+    "authors": "Pérez Valle H",
+    "doi": "10.1038/s41594-026-01963-9",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167383/",
+    "discovered_at": "2026-12-11T13:02:01.240172+00:00",
+    "discovered_at_display": "11 Dec 2026, 06:32 PM IST"
+  },
+  {
     "pmid": "43163140",
     "title": "AI-powered electronic noses: advances in machine learning for food quality and sensory assessment.",
     "abstract": "Electronic noses (e-noses) are devices that mimic the human olfactory system through arrays of gas sensors associated with pattern recognition algorithms to detect, identify, and quantify volatile organic compounds (VOCs) for food quality assessment. Despite the growing application of Artificial Intelligence (AI) and Machine Learning (ML) to enhance e-nose systems, there is limited understanding of how they perform across different food categories. This review summarizes findings from 106 studies published between 2010 and 2026, investigating AI-driven e-nose systems for quality and sensory assessment across dairy, meat, seafood, beverages, fruits, and processed foods. We evaluate the performance of supervised algorithms such as Support Vector Machines (SVM), Random Forest (RF), and Artificial Neural Networks (ANN) alongside Deep Learning (DL) approaches such as transfer learning (TL), Convolutional Neural Networks (CNNs), focusing on classification accuracy, spoilage detection, authenticity testing, and flavor profiling. The reviewed literature consistently shows that ML integration significantly improves odor pattern recognition and reduces reliance on human sensory panels, with deep learning models showing particular strengths in handling high-dimensional sensor data. However, challenges like sensor drift, dataset variability, and limited model generalization remain barriers to wider development. This review highlights the need for standardized datasets and more robust TL approaches to advance e-nose technology toward reliable real-world food safety applications.",
