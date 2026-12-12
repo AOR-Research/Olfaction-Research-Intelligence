@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43171767",
+    "title": "Unraveling the stereospecific recognition and interaction mechanisms of sweet orange characteristic terpenoids by human olfactory receptors.",
+    "abstract": "Citrus-associated terpenoids, including limonene, geraniol, and nerol, are widely used in food and consumer products. However, the receptor-level mechanisms underlying responses to these selected terpenoids and their binary mixtures remain unclear. This study examined receptor-level responses to selected citrus terpenoids using cAMP assay, molecular dynamics simulations and site-directed mutagenesis. Sensory evaluation revealed that the isomeric terpenes geraniol and nerol exhibited opposite interactions with limonene: significant synergy (D = 0.40) and strong antagonism (D = 2.78), respectively. Olfactory receptor assays revealed distinct response patterns of OR1A1 and OR2W1 to the nerol-limonene and geraniol-limonene blends, respectively, at a fixed 1:1 M ratio, which paralleled the contrasting sensory threshold interactions observed for these two mixtures. Furthermore, ARG",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 06",
+    "authors": "Guo Z, Li Y, Zhong C, Zhang J, Niu Y et al.",
+    "doi": "10.1016/j.foodchem.2026.152455",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43171767/",
+    "discovered_at": "2026-12-12T09:00:39.160222+00:00",
+    "discovered_at_display": "12 Dec 2026, 02:30 PM IST"
+  },
+  {
+    "pmid": "43170677",
+    "title": "A Systematic Metabolomics-to-Sensor Framework for Diabetic Ketoacidosis Diagnosis via Breath VOC Analysis.",
+    "abstract": "Breath metabolomics provides rich chemical information on systemic metabolic states, yet translating high-dimensional mass spectrometric data into deployable chemical sensors remains a fundamental challenge in analytical chemistry. This challenge is particularly acute for dynamic metabolic disorders such as diabetic ketoacidosis (DKA), where disease progression involves coordinated shifts across multiple metabolic pathways that single-biomarker approaches are insufficient to capture. Here we report a systematic analytical framework that bridges longitudinal breath metabolomic profiling with a biomarker-guided sensor array for DKA diagnosis and monitoring. In a 101-individual observational cohort study spanning healthy controls, diabetes mellitus, diabetic ketosis, acute DKA, and post-treatment recovery, we employed two complementary high-resolution mass spectrometry platforms, integrating proton-transfer-reaction quadrupole-interface time-of-flight mass spectrometry (PTR-QiToF-MS) and gas chromatography time-of-flight mass spectrometry (GC-ToF-MS) to map 62 volatile organic compounds (VOCs) that evolved with disease progression. Chemometric feature selection and pathway enrichment identified stepwise dysregulation of ketogenesis, gut microbial metabolism, methionine metabolism, and gluconeogenesis as the core metabolic signature of DKA evolution. From this, we derived a six-biomarker panel (acetic acid, propionic acid, methanol, ethanol, acetone, and isoprene) that discriminated DKA with an area under the curve (AUC) of 0.97 and stratified four disease states with an accuracy of 0.82. Guided by this panel, a portable sensor array was constructed, which achieved a diagnostic AUC of 0.83 in an independent clinical validation cohort and enabled tracking of therapeutic response in a representative DKA patient, with the breath metabolomic ketoacidosis score (BMKS, a 0-1 DKA probability readout ) decreasing from 1.00 to 7.63 × 10-7. Unlike screening-oriented approaches that rely on single-analyte or static binary classification, this work establishes an integrated chemical measurement framework that bridges mass spectrometry-based metabolomics, chemometric feature selection, and sensor array transduction, offering a generalizable analytical approach for non-invasive metabolic disease monitoring. Future work will integrate component quantification and sensory mapping on this system to convert disease olfactory signatures from VOC profiles into objective chemical readouts for efficient non-invasive metabolic disease screening.",
+    "journal": "Analytical chemistry",
+    "publication_date": "2026 Dec 11",
+    "authors": "Ji X, Yang Q, Zang S, Shen X, Lv J et al.",
+    "doi": "10.1021/acs.analchem.6c05796",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43170677/",
+    "discovered_at": "2026-12-12T09:00:39.160222+00:00",
+    "discovered_at_display": "12 Dec 2026, 02:30 PM IST"
+  },
+  {
     "pmid": "43167383",
     "title": "From odor recognition to pore opening in a mosquito ionotropic receptor.",
     "abstract": "",
