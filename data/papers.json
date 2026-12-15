@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43186562",
+    "title": "Metal-organic framework-based breath acetone sensing: Toward non-invasive diabetes screening.",
+    "abstract": "Exhaled acetone monitoring offers a non-invasive alternative to blood glucose testing for diabetes screening. However, precise quantification of trace acetone in human breath remains challenging due to low physiological concentrations, high ambient humidity, and complex multi-component volatile organic compound (VOC) interference. Metal-organic frameworks (MOFs) and their derivatives have emerged as ideal candidates for addressing these issues due to their tunable pore structures, extremely high specific surface areas, and customizable functional catalytic sites. Compared with previous reviews, which mainly catalogue MOF synthesis and single-material sensing performance, this review links pore engineering, humidity tolerance, sampling artefacts, algorithm generalization and clinical evidence within a single framework, and separates laboratory-level response from performance measured in real breath. This work discusses the latest advances in the field of MOF-based acetone sensors, covering material design, modification strategies, sensing performance, device integration, and clinical translation. We compare pristine MOFs, MOF-derived porous oxides and heterojunctions, and MOF/carbon or MOF/polymer composites, and elucidate how pore architecture, molecular sieving, wettability regulation, defects, and active sites influence the response kinetics of acetone. Key performance metrics, including trace-level response, detection limit, operating temperature, selectivity, and response/recovery behavior, are evaluated under breath-relevant conditions. In addition, by incorporating limited clinical evidence, the study assesses recent advances such as micro-sampling systems, flexible and low-power platforms, and machine-learning-based humidity decoupling. Finally, this review outlines existing critical technical challenges, such as the trade-off between sensitivity and power consumption, humidity-induced drift, and large-scale cohort validation, thereby proposing future directions for the field to facilitate the translation of this technology into clinical testing.",
+    "journal": "Talanta",
+    "publication_date": "2026 Dec 10",
+    "authors": "Wu X, Qiu P, Peng K, Zhou X, Li X et al.",
+    "doi": "10.1016/j.talanta.2026.131081",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186562/",
+    "discovered_at": "2026-12-15T09:15:31.697639+00:00",
+    "discovered_at_display": "15 Dec 2026, 02:45 PM IST"
+  },
+  {
+    "pmid": "43186295",
+    "title": "Volatile metabolomics, transcriptomics, and machine learning to develop Bacillus-based whole-cell biosensors for early warning of Aspergillus flavus contamination and AFB",
+    "abstract": "Aflatoxin B",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 13",
+    "authors": "Guan Y, Yu X, Ke C, Wang G, Li W et al.",
+    "doi": "10.1016/j.foodchem.2026.152638",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43186295/",
+    "discovered_at": "2026-12-15T09:15:31.697639+00:00",
+    "discovered_at_display": "15 Dec 2026, 02:45 PM IST"
+  },
+  {
     "pmid": "43177706",
     "title": "Effects of Strong-Aroma Baijiu as a Seasoning Adjunct on the Quality of Low-Temperature and Low-Salt Fermented Root Mustard: A Comprehensive Study on Physicochemical Properties and Volatile Profiles.",
     "abstract": "Low-temperature and low-salt fermented root mustard (LSRM) is valued for its flavor and nutritional profile, but the role of seasoning adjuncts in modulating its quality remains unclear. This study investigated the effects of strong-aroma baijiu, used as a seasoning adjunct, at various addition levels (0%, 0.5%, 1.0%, 1.5%, 2.0%, 2.5%, and 3.0%) on the physicochemical properties and volatile profile of LSRM. The results demonstrated that strong-aroma baijiu incorporation decreased the pH and elevated the titratable acidity and amino acid nitrogen contents. The nitrite content was significantly reduced at baijiu addition levels of 1.5% and 3%. Furthermore, baijiu addition did not significantly alter the original water distribution state of LSRM (",
