@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43201859",
+    "title": "The food odorant space and its odor prediction.",
+    "abstract": "Olfaction plays a central role in food perception, influencing flavor, consumer acceptance, and dietary behavior. Despite the importance of food odorants, the structural determinants underlying their sensory properties remain poorly understood. Here, we defined a curated food odorant dataset by integrating the Leibniz-LSB@TUM Odorant Database, Pyrfume, and FooDB, yielding 2209 unique food-related odorants, with harmonized odor labels. Chemoinformatic analysis showed that food odorants occupy a broad region of the general odorant chemical space rather than forming a distinct structural class. We then evaluated the pretrained Open Principal Odor Map (OpenPOM) on food odorants and compared it with OpenPOM retrained on the curated food odorant dataset and with traditional machine-learning models trained on the same data. In cross-validation, tree-based ensemble methods achieved the highest precision-recall performance, outperforming the retrained OpenPOM architecture. These findings indicate that food odorants follow the same structure-odor principles as odorants in general, while dedicated food odorant data support accurate prediction of their odor labels. The curated food odorant dataset and predictive models provide food and flavor scientists with accessible tools for exploring known food odorants and predicting odor labels for new compounds.",
+    "journal": "Current research in food science",
+    "publication_date": "2026",
+    "authors": "Ferri F, Siebenhaar A, Kreißl J, Mall V, Lalis M et al.",
+    "doi": "10.1016/j.crfs.2026.101634",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43201859/",
+    "discovered_at": "2026-12-17T21:40:14.228673+00:00",
+    "discovered_at_display": "18 Dec 2026, 03:10 AM IST"
+  },
+  {
     "pmid": "43198808",
     "title": "Alginate concentration modulates wall structure and volatile profiles of OSA starch-based Antarctic krill oil microcapsules.",
     "abstract": "Antarctic krill oil (AKO) is rich in phospholipid-bound omega-3 long-chain polyunsaturated fatty acids and astaxanthin but prone to oxidation and off-odor development during processing and storage. AKO microcapsules with octenyl succinic anhydride-modified starch (OSA starch)/sodium alginate (SA)-Ca",
