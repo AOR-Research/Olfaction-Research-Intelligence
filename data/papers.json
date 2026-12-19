@@ -1,5 +1,53 @@
 [
   {
+    "pmid": "43212701",
+    "title": "Multivalent-Pr-Regulated Defect-Structure Coupling in Open-Hollow CeO2 Enables Room-Temperature n-Butanol Sensing and Dynamic Gas Fingerprinting.",
+    "abstract": "Room-temperature chemiresistive sensing of volatile organic compounds is often limited by sluggish surface reaction kinetics and insufficient analyte discrimination without external heating. Herein, we address these limitations by regulating the defect chemistry and structural evolution of CeO2 through multivalent Pr incorporation. Pr-doped CeO2 hollow microspheres were synthesized to establish the composition-dependent relationships among defect chemistry, structural evolution, and room-temperature sensing performance. Pr incorporation promoted the evolution of CeO2 from closed hollow microspheres to a gas-accessible open-hollow architecture, facilitating molecular diffusion and exposure of inner reaction regions. The optimized 10% Pr-CeO2 exhibits the largest Raman defect ratio and an enhanced EPR signal and achieves a response of approximately 2000% toward 200 ppm n-butanol at 25 °C, with response/recovery times of 80/62 s, detection down to 500 ppb, good repeatability, 30-day stability, and distinguishable responses over 20-80% relative humidity. In situ DRIFTS revealed n-butanol adsorption and the evolution of oxygen-containing intermediates, indicating progressive surface oxidation. The resistance increase upon n-butanol exposure was proposed to originate from defect-assisted carrier localization and enhanced interparticle barriers. Furthermore, a CeO2/10% Pr-CeO2 dual-sensor array achieved 100% six-gas classification accuracy using Random Forest. These results highlight multivalent-Pr-mediated defect-structure coupling as an effective strategy for room-temperature n-butanol sensing and multispecies gas discrimination.",
+    "journal": "ACS sensors",
+    "publication_date": "2026 Dec 18",
+    "authors": "Yan L, Han D, Hu T, Cheng Z, Yang Y et al.",
+    "doi": "10.1021/acssensors.6c04484",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43212701/",
+    "discovered_at": "2026-12-19T11:17:58.114408+00:00",
+    "discovered_at_display": "19 Dec 2026, 04:47 PM IST"
+  },
+  {
+    "pmid": "43211579",
+    "title": "Aroma degradation in lemon beverages during thermal storage: Key aroma markers, sensory correlations, and proposed chemical transformation pathways.",
+    "abstract": "Lemon beverages are susceptible to aroma deterioration during storage, but the relationships among volatile changes, sensory evolution, and chemical transformation remain unclear. Two commercial lemon beverages (LJ and LW) were subjected to accelerated storage at 35, 45, and 55 °C. Sensory evaluation, electronic-nose (E-nose) analysis, headspace solid-phase microextraction coupled with gas chromatography-time-of-flight mass spectrometry (HS-SPME-GC-TOFMS), odor activity values, GC-olfactometry, and multivariate statistics were integrated to characterize aroma evolution. Eighty-four volatile compounds were identified, and nine and eleven key aroma markers were screened in LJ and LW, respectively. Both beverages showed a decrease in the terpenes and alcohols that are associated with citrus and floral aromas. Furfural accumulated markedly in LJ, whereas α-terpineol, p-cymene, and eucalyptol showed more pronounced increases in LW. Model systems supported selected precursor-product relationships and sugar-ascorbic acid-associated furfural formation. These findings provide insights into storage-induced aroma deterioration and a basis for improving aroma stability in lemon beverages.",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 17",
+    "authors": "Jiang Y, Hu B, Han L, Zhang D, Liang H et al.",
+    "doi": "10.1016/j.foodchem.2026.152730",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43211579/",
+    "discovered_at": "2026-12-19T11:17:58.114408+00:00",
+    "discovered_at_display": "19 Dec 2026, 04:47 PM IST"
+  },
+  {
+    "pmid": "43211575",
+    "title": "Delineating the formation mechanisms of meat quality and flavor indicated by multi-omics analysis in Yantai black pigs.",
+    "abstract": "Chinese indigenous black pig breeds are frequently viewed as premium sources of pork due to their superior muscle quality and unique taste. This study aimed to construct a molecular framework that governs pork flavor and lipid components by multi-omics. The findings indicated that the most meat quality indicators of Yantai black (YT) pork were significantly superior to Landrace × Yorkshire (LY) pork. Electronic nose (E-nose) analysis revealed that the aromatic profiles varied between the two breeds pork. Additionally, pork from YT and Duroc × YT (DY) was distinguished by higher levels of ω-3 polyunsaturated fatty acids and organooxygen compounds, indicating differences in their metabolic properties and potential for IMF. Moreover, several key DEGs might be involved in the amino acid and fat metabolism-related pathways. A correlation network linking genes, lipids, and VOCs was also established using the Pearson correlation coefficient, underscoring the potential intricate interactions among factors affecting pork flavor.",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Nov 10",
+    "authors": "Qin M, Ma C, Zhang Y, Li G, Zhang X et al.",
+    "doi": "10.1016/j.foodchem.2026.152077",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43211575/",
+    "discovered_at": "2026-12-19T11:17:58.114408+00:00",
+    "discovered_at_display": "19 Dec 2026, 04:47 PM IST"
+  },
+  {
+    "pmid": "43211340",
+    "title": "Effects of different processing methods on volatile organic compounds and flavor in Ziziphi Spinosae Semen oil.",
+    "abstract": "Ziziphi Spinosae Semen oil is a natural lipid extracted from Ziziphi Spinosae Semen with a unique flavor and medicinal properties that make it popular among consumers. To investigate the effects of different processing methods on the volatile organic compounds (VOCs) and flavor of Ziziphi Spinosae Semen oil, this study employed gas chromatography-mass spectrometry (GC-MS), gas chromatography-ion mobility spectrometry (GC-IMS), and the Heracles NEO ultra-fast gas chromatography electronic nose, combined with multivariate statistical methods including relative odor activity value (ROAV), partial least squares discriminant analysis (PLS-DA), and Euclidean distance, to analyze the VOC composition, flavor, and key flavor markers of Ziziphi Spinosae Semen oil obtained via four processing methods (cold pressing, hot pressing, supercritical CO",
+    "journal": "Talanta",
+    "publication_date": "2026 Dec 17",
+    "authors": "Liu Y, Xie P, Dai Y, Li T, Peng T et al.",
+    "doi": "10.1016/j.talanta.2026.131138",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43211340/",
+    "discovered_at": "2026-12-19T11:17:58.114408+00:00",
+    "discovered_at_display": "19 Dec 2026, 04:47 PM IST"
+  },
+  {
     "pmid": "43209902",
     "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
     "abstract": "Non-pharmacological interventions are increasingly recognised as important approaches for supporting the well-being of people with dementia and their caregivers. Aromatherapy and olfactory stimulation have been associated with reduced agitation through memory evocation and emotional regulation. However, evidence supporting purposefully designed olfactory environments in dementia care facilities remains limited. In particular, few interventions address both mood enhancement and the mitigation of unpleasant environmental odours using safe, naturally derived essential oils. As a result, designed scent interventions for preventive and supportive use in dementia care settings remain underexplored. A systematic literature review was conducted using the keywords \"dementia\" and \"aromatherapy\" to inform a design-led research process focused on therapeutic scent formulation and delivery via room spray application. Controlled laboratory testing assessed scent diffusion and persistence using instrumental analysis of natural spray samples compared with ambient air via an electronic nose (E-nose), alongside panel-based sensory evaluation. Odour diffusion and longevity were evaluated by 10 participants using a 10-point rating scale measuring perceived odour intensity and impact at 10-minute intervals. Testing was conducted in a controlled indoor laboratory environment with a volume of 42 m The 'Memories' Room Spray was developed as a therapeutic olfactory intervention combining Rosemary (Salvia rosmarinus) leaf oil, Juniper berry (Juniperus communis) fruit oil, Pomelo (Citrus maxima) peel oil, geranium (Pelargonium graveolens), and Bergamot (Citrus bergamia) peel oil, to convey a positive and hopeful affective tone. The formulation elicited significantly higher sensory responses than ambient air across all perceptual dimensions, particularly response latency, with the scent detected immediately upon application. Quantitative findings indicated that perceived odour intensity declined by approximately 45% within 60 minutes, corresponding to an average decrease of 0.07 points per minute. However, direct associations with Behavioral and Psychological Symptoms of Dementia (BPSD) were limited in this phase of testing. Olfactory-based interventions represent an affordable and scalable approach to enhancing quality of life in dementia care environments. The 'Memories' Room Spray demonstrates how sensory-informed, inclusive design can translate research into practical tools for everyday caregiving. Further research is needed to examine long-term effects, clinical outcomes, and real-world application in dementia care settings.",
