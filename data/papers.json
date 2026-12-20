@@ -1,5 +1,53 @@
 [
   {
+    "pmid": "43214539",
+    "title": "Characterizing VOCs variation in black mulberry across different geographical origins via electronic nose and GC × GC-TOF-MS.",
+    "abstract": "Black mulberry exhibits geographical variation in volatile composition and sensory characteristics, but the underlying volatile differences remain insufficiently understood. This study integrated E-nose, HS-SPME-GC × GC-TOF-MS, and sensory evaluation to investigate volatile profiles of black mulberries from Sichuan (SS-1), Shandong (SS-2), Xinjiang (SS-3), and Shanxi (SS-4). E-nose analysis revealed distinct odor response patterns among geographical groups, while GC × GC-TOF-MS tentatively annotated 545 volatile compounds. Multivariate analysis screened candidate differential compounds, and ROAV evaluation identified potential key volatile contributors. Sensory evaluation demonstrated distinct regional characteristics, with differences mainly observed in fruity, sweet, fatty, and floral attributes. Esters, dimethyl trisulfide, 1-butanol, and ethyl 3-cyclohexenecarboxylate were identified as important compounds associated with regional variation. These findings provide insights into geographical differences in black mulberry volatile profiles and potential markers for quality evaluation.",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Qi R, Zhao H, Gao X, Mao N, Wang L et al.",
+    "doi": "10.1016/j.fochx.2026.104918",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214539/",
+    "discovered_at": "2026-12-20T11:26:49.043083+00:00",
+    "discovered_at_display": "20 Dec 2026, 04:56 PM IST"
+  },
+  {
+    "pmid": "43214135",
+    "title": "Comparative analysis of flavor characteristics in different parts of",
+    "abstract": "",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Wang T, Hu G, Ren Y, Cao S, Wu M et al.",
+    "doi": "10.1016/j.fochx.2026.104930",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214135/",
+    "discovered_at": "2026-12-20T11:26:49.043083+00:00",
+    "discovered_at_display": "20 Dec 2026, 04:56 PM IST"
+  },
+  {
+    "pmid": "43214126",
+    "title": "Effects of functional starter cultures on quality characteristics and dynamic changes in volatile flavor compounds of fermented lamb jerky during processing.",
+    "abstract": "This study investigated the dynamic changes in quality characteristics and volatile flavor profiles of fermented lamb jerky inoculated with functional strains (degradation of purine compounds) during processing. The experiment comprised five groups: spontaneous fermentation (C), three single-strain starter culture treatments (T1-T3), and one mixed-strain starter culture treatment (T4). Of the 56 volatile compounds detected, 13 candidate key aroma-active volatile compounds were identified by integrating variable importance in projection scores and estimated odor activity values. Their associations with amino acid composition and electronic nose responses, together with quality and flavor-related characteristics across starter culture treatments, were examined, with T4 exhibiting noteworthy relative characteristics in selected physicochemical and amino acid parameters. These findings provide a new theoretical basis for selecting functional starter cultures and understanding their effects on quality and flavor evolution during functional meat product processing.",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Liu J, Wang N, Zhang Y, Liu J, Sun X et al.",
+    "doi": "10.1016/j.fochx.2026.104942",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43214126/",
+    "discovered_at": "2026-12-20T11:26:49.043083+00:00",
+    "discovered_at_display": "20 Dec 2026, 04:56 PM IST"
+  },
+  {
+    "pmid": "43216934",
+    "title": "OdorGrapher: long-tail-aware graph learning for multi-label molecular odor prediction.",
+    "abstract": "Available molecular-odor datasets are sparse, multi-label and strongly long-tailed, limiting the recovery of rare descriptors. We harmonized The GoodScents Company, Leffingwell and FlavorDB into 5,951 molecular records, 160 descriptors and 26,931 recorded positive molecule-descriptor annotations, and developed OdorGrapher, which combines atom-bond message passing, hybrid graph readout, descriptor-family-aware refinement and imbalance-aware optimization. In protocol-matched nested evaluations, OdorGrapher achieved higher mean area under the precision-recall curve (PR-AUC) than Open Principal Odor Map (OpenPOM) under both molecule-level and scaffold splitting. OdorGrapher also achieved the highest mean performance among the evaluated baselines in the broader five-fold comparison. Descriptor-level comparisons showed broadly distributed improvements, and enrichment analysis provided chemical context for selected cases.",
+    "journal": "Journal of cheminformatics",
+    "publication_date": "2026 Dec 19",
+    "authors": "Jin Z, Jiang Y, Yao L, Zheng C",
+    "doi": "10.1093/nar/gkx957",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43216934/",
+    "discovered_at": "2026-12-20T11:26:49.043083+00:00",
+    "discovered_at_display": "20 Dec 2026, 04:56 PM IST"
+  },
+  {
     "pmid": "43212701",
     "title": "Multivalent-Pr-Regulated Defect-Structure Coupling in Open-Hollow CeO2 Enables Room-Temperature n-Butanol Sensing and Dynamic Gas Fingerprinting.",
     "abstract": "Room-temperature chemiresistive sensing of volatile organic compounds is often limited by sluggish surface reaction kinetics and insufficient analyte discrimination without external heating. Herein, we address these limitations by regulating the defect chemistry and structural evolution of CeO2 through multivalent Pr incorporation. Pr-doped CeO2 hollow microspheres were synthesized to establish the composition-dependent relationships among defect chemistry, structural evolution, and room-temperature sensing performance. Pr incorporation promoted the evolution of CeO2 from closed hollow microspheres to a gas-accessible open-hollow architecture, facilitating molecular diffusion and exposure of inner reaction regions. The optimized 10% Pr-CeO2 exhibits the largest Raman defect ratio and an enhanced EPR signal and achieves a response of approximately 2000% toward 200 ppm n-butanol at 25 °C, with response/recovery times of 80/62 s, detection down to 500 ppb, good repeatability, 30-day stability, and distinguishable responses over 20-80% relative humidity. In situ DRIFTS revealed n-butanol adsorption and the evolution of oxygen-containing intermediates, indicating progressive surface oxidation. The resistance increase upon n-butanol exposure was proposed to originate from defect-assisted carrier localization and enhanced interparticle barriers. Furthermore, a CeO2/10% Pr-CeO2 dual-sensor array achieved 100% six-gas classification accuracy using Random Forest. These results highlight multivalent-Pr-mediated defect-structure coupling as an effective strategy for room-temperature n-butanol sensing and multispecies gas discrimination.",
