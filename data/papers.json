@@ -1,5 +1,41 @@
 [
   {
+    "pmid": "43228800",
+    "title": "Modulating the aroma profile of light-fermented sour tea via co-fermentation with floral and fruity botanicals.",
+    "abstract": "Light-fermented sour tea (ST), produced from Yunnan sun-dried green tea (GT) by short-term aerobic fermentation with Aspergillus niger RAF106, exhibits a relatively simple aroma profile. We investigated how co-fermentation with botanicals alters the aroma characteristics of ST. GT was separately co-fermented with 19 floral, fruity, and leafy botanicals, from which osmanthus (GH), citrus (XQG), magnolia (YL), and gardenia (ZZ) were selected based on sensory evaluation and total polyphenol and flavonoid contents. Aroma profiles were characterized using an electronic nose and HS-SPME-GC-MS, combined with OPLS-DA and relative odor activity value analysis. Botanical co-fermentation markedly altered the volatile composition and generated distinct aroma profiles among the fermented teas. Across the five teas, 71 volatile compounds were tentatively identified, and nine candidate differential aroma-associated compounds were screened. Phenylethyl alcohol and linalool showed high potential odor contributions across all samples, whereas α-ionone, D-limonene, α-copaene, β-caryophyllene, and dihydroactinidiolide were associated with sample-specific aroma characteristics. These findings indicate that microbial-botanical co-fermentation can reshape the volatile profile of ST and promote distinct and more diverse aroma characteristics. Workflow diagram showing the preparation and analysis of fermented teas. Yunnan large-leaf sun-dried green tea is fermented with Aspergillus niger RAF106 to produce light-fermented sour tea or is co-fermented with gardenia, osmanthus, citrus, or magnolia. The teas undergo sensory evaluation, electronic-nose analysis, and headspace solid-phase microextraction followed by gas chromatography-mass spectrometry. The results are visualized using principal component analysis and a heat map, and ROAV-based screening is used to assess odor contributions.",
+    "journal": "NPJ science of food",
+    "publication_date": "2026 Dec 13",
+    "authors": "Cai M, Tang J, Yu S, Wang Y, Huang H et al.",
+    "doi": "10.1016/j.fochx.2024.101764",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43228800/",
+    "discovered_at": "2026-12-23T12:56:19.344608+00:00",
+    "discovered_at_display": "23 Dec 2026, 06:26 PM IST"
+  },
+  {
+    "pmid": "43227587",
+    "title": "Beyond Nasal Mimicry: Ectopic Olfactory Receptor Physiology as a Design Principle for Bioelectronic Sensing.",
+    "abstract": "Bioelectronic noses select olfactory receptors almost entirely from odorant-response screens; this Perspective asks how they should be selected when the target is an endogenous metabolite in an aqueous matrix. We propose a second criterion, validated ectopic receptor-ligand relationships, in which a receptor expressed outside the nose has a defined response to endogenous or microbiota-derived chemistry, and we separate the identification it performs from the qualification it does not. We compile the ectopic pairs meeting a stated evidence standard, set each reported ligand concentration against the receptor's measured potency, specify the transduction problem in a high-ionic-strength fluid, and distinguish when a cross-reactive array adds value from when a single selective measurement suffices. The comparison exposes a constraint the field has not confronted: among the few pairs with both numbers, the ligand's concentration in the systemic fluids a device would sample lies two to four orders of magnitude below the half-maximal effective concentration, a mismatch that narrows only in the compartment where the ligand is produced. For the best-characterized pair, human OR51E2 and propionate, the receptor responds with millimolar potency while peripheral serum propionate is 1-10 μmol/L, and it does not discriminate propionate from the more abundant acetate. A physiology-guided device must therefore choose its matrix, engineer the receptor, or show a usable signal far below the half-maximally activating concentration; we make that choice explicit and define a matrix-tiered benchmark with acceptance criteria: OR51E2 on a field-effect transducer quantifying propionate in a fecal extract, against a mass-spectrometric reference.",
+    "journal": "ACS sensors",
+    "publication_date": "2026 Dec 22",
+    "authors": "Jang S, Yoo J, Kang K, Kim J, Noh J et al.",
+    "doi": "10.1021/acssensors.6c03971",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43227587/",
+    "discovered_at": "2026-12-23T12:56:19.344608+00:00",
+    "discovered_at_display": "23 Dec 2026, 06:26 PM IST"
+  },
+  {
+    "pmid": "43227510",
+    "title": "Flavor enhancement of defatted sea cucumber gonad protein hydrolysates using a laccase-mediated mild Maillard synergistic system.",
+    "abstract": "Sea cucumber gonads are rich in nutrients, but their strong fishy odor limits their high-value applications. This study investigated hydrolysate of defatted sea cucumber (Apostichopus japonicus) gonads. Laccase was introduced into the \"proteolytic hydrolysis-mild Maillard reaction\" process system. Optimal Maillard conditions using alkaline proteinase and trypsin were determined through electronic nose and grafting degree analysis. Volatile organic compounds were profiled to elucidate the indirect effects of laccase on flavor enhancement. The results indicated that laccase pretreatment reduced fishy odor and undesirable volatile compounds (hexanal, heptanal, heptanol) and inhibited lipid oxidation-related off-flavors. It also modified flavor precursors, increasing important aromatic compounds (benzaldehyde, 3-methylbutanal, 2,5-dimethylpyrazine), and these substrate-level changes subsequently altered the Maillard reaction pathways, enhancing pleasant aromas. The combined laccase oxidation and mild Maillard reaction effectively reduced fishy odors and improved meaty aromas, offering a promising strategy for flavor enhancement and high-value utilization of sea cucumber gonads.",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 20",
+    "authors": "Yu J, Li Y, Chen B, Chen X, Jia X et al.",
+    "doi": "10.1016/j.foodchem.2026.152782",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43227510/",
+    "discovered_at": "2026-12-23T12:56:19.344608+00:00",
+    "discovered_at_display": "23 Dec 2026, 06:26 PM IST"
+  },
+  {
     "pmid": "43226677",
     "title": "Colorimetric Sensor Array Incorporating Mixed Natural Pigments for Freshness Monitoring of Animal-Derived Foods.",
     "abstract": "Safe, accurate, and nondestructive freshness assessment is essential for quality control of animal-derived foods, yet remains challenging given the limited chromatic responses of natural pigments (NPs). Herein, a colorimetric sensor array (CSA) comprising mixed NPs was developed to enhance chromatic diversity and sensitivity through differentiated pH dependent optical responses. Specifically, three halochromic NPs (shikonin, curcumin, and alizarin) were pairwise combined to broaden the chromatic response space through spectral complementarity and reinforced optical responses. Density functional theory analysis provided insight into the molecular interactions associated with pigment association and binding to a representative volatile base. Owing to NP mixing, the resulting mixtures collectively spanned 416-618 nm, 44.3% broader than the widest range among the individual pigments. The broader spectral coverage translated into clearly differentiated chromatic responses, including pronounced brown and violet blue transitions under neutral to alkaline conditions. For freshness assessment, the CSA detected representative total volatile basic nitrogen (TVB-N), including ammonia, dimethylamine, and trimethylamine, with detection limits of 17.25, 11.94, and 5.58 ppm, respectively. A deep learning (DL) model quantified TVB-N in animal-derived foods, achieving a prediction correlation coefficient of 0.9077, followed by external validation in pork, beef, and snakehead fillets. This work establishes an analytical strategy coupling a CSA comprising mixed NPs with DL for quantitative freshness assessment of animal-derived foods.",
