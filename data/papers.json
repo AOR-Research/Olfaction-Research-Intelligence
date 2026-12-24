@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43233803",
+    "title": "Aroma interactions in membrane-clarified sugarcane syrup: sensory validation and receptor-level computational insights.",
+    "abstract": "Membrane-clarified sugarcane syrup (MSS) contains diverse volatile compounds, but binary aroma interactions remain unclear. This study combined GC-MS/ROAV analysis, aroma recombination and omission tests, E-nose analysis, 3-AFC sensory threshold evaluation, molecular docking, POPC-embedded MD simulations, and gmx_MMPBSA calculations to investigate key odorants and their interactions. Seventy-one volatiles were identified, and six representative odorants were validated as perceptible contributors to reconstructed syrup aroma. Sensory threshold analysis indicated partial addition in 10 of the 15 odorant pairs and suppression in four. Only decanal-guaiacol showed synergy (D = 0.406). E-nose results provided complementary but not fully consistent instrumental information. OR1A1 simulations indicated combination-dependent receptor-level binding behavior: the MM/GBSA estimate for nonanal varied among trajectories and was lower on average in the presence of decanal, whereas decanal-guaiacol showed differential ligand retention in OR1A1. These findings provide sensory evidence and receptor-level computational clues for aroma modulation in sugarcane-derived products.",
+    "journal": "Food chemistry",
+    "publication_date": "2026 Dec 21",
+    "authors": "Nong C, Xiong Y, Zhou X, Zhu Y, Li K et al.",
+    "doi": "10.1016/j.foodchem.2026.152817",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43233803/",
+    "discovered_at": "2026-12-24T13:01:08.335313+00:00",
+    "discovered_at_display": "24 Dec 2026, 06:31 PM IST"
+  },
+  {
     "pmid": "43232512",
     "title": "Non-Invasive Colorectal Cancer Screening Using ONCO-VOC Breath Analyzer.",
     "abstract": "Early detection of colorectal cancer (CRC) remains a major global health priority, yet current screening methods are invasive, costly, and under-utilized. In this study, we investigated volatile organic compounds (VOCs) in exhaled breath as non-invasive biomarkers reflecting metabolic alterations associated with tumorigenesis. GC-MS analysis of 84 breath samples revealed statistically significant differences in the concentrations of several VOCs between CRC patients and healthy controls, including acetone, isoprene, isopropanol and propanol, suggesting disease-associated metabolic alterations. In parallel, we present ONCO-VOC, a novel, portable, and non-invasive breath analyzer equipped with 48 molecularly modified gold-nanoparticle sensors, designed to detect CRC-associated VOC patterns. The device was tested on 530 clinical samples collected prospectively across three European clinical sites in Germany and Portugal. Across multiple classifiers, the system achieved robust discrimination between CRC patients and healthy controls, with the best models reaching moderate to high ROC-AUC scores close to 0.9, reflecting clinically meaningful sensitivity-specificity trade-offs. This work presents the results of the first phase of the ongoing ONCOSCREEN clinical trials, and the outcomes are intended to drive further optimization of the device's sensor chemistry. Overall, these results demonstrate the feasibility of a portable and easy-to-use breath analyzer for CRC screening and highlight the potential of VOC-based diagnostics for large-scale, non-invasive early detection.",
