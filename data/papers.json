@@ -1,5 +1,17 @@
 [
   {
+    "pmid": "43239090",
+    "title": "Machine Learning-Assisted PEI-Ti",
+    "abstract": "The inherent cross-sensitivity of metal oxide semiconductor (MOS) sensors limits the identification and quantitative analysis of acetone and alcohols. In this study, a polyethyleneimine (PEI)-modified Ti",
+    "journal": "Nanomaterials (Basel, Switzerland)",
+    "publication_date": "2026 Dec 10",
+    "authors": "Liang H, Yao L, Guo L, Tang Z, Liu C et al.",
+    "doi": "10.3390/nano16241635",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43239090/",
+    "discovered_at": "2026-12-24T22:23:46.246771+00:00",
+    "discovered_at_display": "25 Dec 2026, 03:53 AM IST"
+  },
+  {
     "pmid": "43233803",
     "title": "Aroma interactions in membrane-clarified sugarcane syrup: sensory validation and receptor-level computational insights.",
     "abstract": "Membrane-clarified sugarcane syrup (MSS) contains diverse volatile compounds, but binary aroma interactions remain unclear. This study combined GC-MS/ROAV analysis, aroma recombination and omission tests, E-nose analysis, 3-AFC sensory threshold evaluation, molecular docking, POPC-embedded MD simulations, and gmx_MMPBSA calculations to investigate key odorants and their interactions. Seventy-one volatiles were identified, and six representative odorants were validated as perceptible contributors to reconstructed syrup aroma. Sensory threshold analysis indicated partial addition in 10 of the 15 odorant pairs and suppression in four. Only decanal-guaiacol showed synergy (D = 0.406). E-nose results provided complementary but not fully consistent instrumental information. OR1A1 simulations indicated combination-dependent receptor-level binding behavior: the MM/GBSA estimate for nonanal varied among trajectories and was lower on average in the presence of decanal, whereas decanal-guaiacol showed differential ligand retention in OR1A1. These findings provide sensory evidence and receptor-level computational clues for aroma modulation in sugarcane-derived products.",
