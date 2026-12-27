@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43243428",
+    "title": "AI-Assisted ZnS/CuS Nanostructured Biosensors for Early Lung Cancer Biomarker Detection: Material Design, Multimodal Sensing and Translational Perspectives.",
+    "abstract": "Biomarker-based biosensing offers a promising complementary strategy for early risk assessment, minimally invasive monitoring and point-of-care decision support. This study critically examines the emerging potential of zinc sulfide (ZnS), copper sulfide (CuS) and ZnS/CuS heterostructure nanomaterials for lung cancer biomarker detection, with emphasis on material design, biofunctionalization, signal transduction and AI/ML-assisted interpretation. Clinically relevant biomarker classes, including protein markers, mutation-associated nucleic acids, circulating miRNAs, exosomes signatures and breath-derived volatile organic compounds, are discussed in relation to suitable biological matrices and biosensor architectures. Particular attention is given to the complementary properties of ZnS and CuS: ZnS can contribute wide-bandgap semiconductor behavior, fluorescence response, photoactivity and photoelectrochemical signal generation, whereas CuS can enhance conductivity, redox activity, catalytic amplification, charge transfer and near-infrared optical response. Bibliometric mapping using VOSviewer (VOS: visualization of similarities) is employed to evaluate thematic connectivity among AI/ML-assisted biosensing, cancer biomarker detection, ZnS/CuS-related nanomaterials and diagnostic signal interpretation. The exploratory bibliometric findings suggest that ZnS/CuS-specific research is less visibly represented within the broader computational and diagnostic biosensing landscape. Finally, the study outlines analytical benchmarking requirements, matrix-aware validation, material and bio interface challenges, regulatory considerations and future directions for developing clinically relevant AI-integrated ZnS/CuS biosensing platforms.",
+    "journal": "Critical reviews in analytical chemistry",
+    "publication_date": "2026 Dec 26",
+    "authors": "Chhetri SS, Bhakuni MS, Singh PP, Singh PK, Shamra A",
+    "doi": "10.1080/10408347.2026.2782765",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43243428/",
+    "discovered_at": "2026-12-27T12:27:08.651484+00:00",
+    "discovered_at_display": "27 Dec 2026, 05:57 PM IST"
+  },
+  {
+    "pmid": "43243357",
+    "title": "A four-channel colorimetric sensing array based on moisture-resistant ZIF-11@Dye@COF composite for early warning of aflatoxin.",
+    "abstract": "A four-channel colorimetric sensor was fabricated integrating zeolitic imidazolate framework@Dye@covalent organic framework (ZIF-11@Dye@COF) composites, a portable detection device and a self-developed color recognition APP for visual early warning of aflatoxin contamination via pre-harvest volatile organic compounds (VOCs). The sensor utilizes the high porosity of the MOF core and the hydrophobicity of the COF shell to enable efficient discrimination and detection of trace VOCs while substantially mitigating humidity interference. Response signals from specific VOCs were converted into fingerprint spectra, and linear discriminant analysis and hierarchical cluster analysis successfully distinguished six VOCs. In practical samples, VOCs release patterns during mold contamination of corn, wheat, and peanuts were highly correlated with aflatoxin B1 (AFB1) accumulation, enabling early warning and grading of grain spoilage. This colorimetric sensor provides a feasible on-site strategy for on-site early warning and graded detection of grain mold and aflatoxin risk.",
+    "journal": "Analytica chimica acta",
+    "publication_date": "2027 Feb 01",
+    "authors": "Hou X, Gong M, Chen S, Wang M, Zhao H et al.",
+    "doi": "10.1016/j.aca.2026.346634",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43243357/",
+    "discovered_at": "2026-12-27T12:27:08.651484+00:00",
+    "discovered_at_display": "27 Dec 2026, 05:57 PM IST"
+  },
+  {
     "pmid": "43239090",
     "title": "Machine Learning-Assisted PEI-Ti",
     "abstract": "The inherent cross-sensitivity of metal oxide semiconductor (MOS) sensors limits the identification and quantitative analysis of acetone and alcohols. In this study, a polyethyleneimine (PEI)-modified Ti",
