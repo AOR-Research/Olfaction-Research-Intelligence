@@ -1,5 +1,41 @@
 [
   {
+    "pmid": "43248874",
+    "title": "A dataset of urban air quality and meteorological observations from Tashkent, Uzbekistan (February-September 2024).",
+    "abstract": "This data article describes a time-resolved urban air quality and meteorological dataset collected outdoors at the National Research University \"TIIAME\" in Tashkent, Uzbekistan. Measurements were acquired using a Henan Oceanus AQM-09 ambient air quality monitoring system installed approximately 3 m above ground level. The monitoring system records gaseous pollutants, particulate matter and meteorological variables and internally provides approximately 30-min average values. The deposited dataset contains 9,546 timestamped observations collected from 26 February 2024 to 18 September 2024. Variables include carbon monoxide (CO), nitrogen dioxide (NO2), ozone (O3), sulfur dioxide (SO2), particulate matter (PM2.5 and PM10), total suspended particles (TSP), total volatile organic compounds (TVOC), air temperature, relative humidity, wind speed and wind direction. Individual sensor outputs were originally exported as parameter-specific CSV files and were consolidated by timestamp into one tabular CSV file for publication. No post-export imputation, interpolation, smoothing, normalization or outlier removal was applied. The median interval between consecutive observations is 30 min and the approximate temporal completeness over the observation period is 96.94%. The dataset can support reproducible air-quality characterization, multivariate time-series modelling, forecasting, anomaly detection, sensor-data quality assessment and comparison with other urban monitoring datasets. The data are openly available in Mendeley Data under DOI 10.17632/nmpz7jds4f.3.",
+    "journal": "Data in brief",
+    "publication_date": "2027 Feb",
+    "authors": "Mamatov N, Asqarov Q, Xoitqulov A, Mukhiyatdinov J, Madaminjonov A",
+    "doi": "10.1016/j.dib.2026.113527",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43248874/",
+    "discovered_at": "2026-12-29T01:23:57.133636+00:00",
+    "discovered_at_display": "29 Dec 2026, 06:53 AM IST"
+  },
+  {
+    "pmid": "43248817",
+    "title": "Integrated volatilomic and metabolomic analyses reveal the metabolic mechanisms underlying strain-dependent aroma differentiation in",
+    "abstract": "Aroma is a critical quality attribute of mushrooms, yet strain-dependent variation within the genus",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Gu M, Chen Q, Huang C, Shi A, Gontard N et al.",
+    "doi": "10.1016/j.fochx.2026.104961",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43248817/",
+    "discovered_at": "2026-12-29T01:23:57.133636+00:00",
+    "discovered_at_display": "29 Dec 2026, 06:53 AM IST"
+  },
+  {
+    "pmid": "43244925",
+    "title": "Chemiresistive Electronic Noses and Machine Learning for Gas and Volatile Organic Compound Mixture Analysis.",
+    "abstract": "Chemiresistive electronic nose (e-nose) sensor arrays are emerging as powerful platforms for detecting volatile organic compounds (VOCs) in complex gas environments. Single chemiresistive sensors typically lack the selectivity needed to resolve multiple analytes and suffer from drift and crosstalk, necessitating multi-sensor arrays. These arrays generate distinct fingerprints for each analyte, arising from differences in adsorption energy, charge transfer, and adsorption-desorption kinetics, which are analyzed using machine learning (ML)-based methods. This review examines advances in e-nose architectures, fabrication strategies, and material design for discriminating VOCs and gases in mixtures. The role of ML in multi-sensor data interpretation is explored, tracing the advancement from conventional statistical approaches to more sophisticated deep learning architectures. Advances in sensing-material optimization and robust ML algorithms have lowered detection limits to the ppb level and raised classification accuracies above 95% for complex mixtures under controlled laboratory conditions. However, most results rely on small laboratory datasets without external validation; humidity, drift, and device-to-device variability remain critical bottlenecks. Applications in food safety, agriculture, environmental analysis, and healthcare diagnostics are critically discussed. The article outlines the current limitations and prospects for accurate and scalable electronic nose technologies.",
+    "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+    "publication_date": "2026 Dec 28",
+    "authors": "Gaur S, Lalwani D, Qu D, Bharti N, Kumar R et al.",
+    "doi": "10.1002/smll.77285",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43244925/",
+    "discovered_at": "2026-12-29T01:23:57.133636+00:00",
+    "discovered_at_display": "29 Dec 2026, 06:53 AM IST"
+  },
+  {
     "pmid": "43243428",
     "title": "AI-Assisted ZnS/CuS Nanostructured Biosensors for Early Lung Cancer Biomarker Detection: Material Design, Multimodal Sensing and Translational Perspectives.",
     "abstract": "Biomarker-based biosensing offers a promising complementary strategy for early risk assessment, minimally invasive monitoring and point-of-care decision support. This study critically examines the emerging potential of zinc sulfide (ZnS), copper sulfide (CuS) and ZnS/CuS heterostructure nanomaterials for lung cancer biomarker detection, with emphasis on material design, biofunctionalization, signal transduction and AI/ML-assisted interpretation. Clinically relevant biomarker classes, including protein markers, mutation-associated nucleic acids, circulating miRNAs, exosomes signatures and breath-derived volatile organic compounds, are discussed in relation to suitable biological matrices and biosensor architectures. Particular attention is given to the complementary properties of ZnS and CuS: ZnS can contribute wide-bandgap semiconductor behavior, fluorescence response, photoactivity and photoelectrochemical signal generation, whereas CuS can enhance conductivity, redox activity, catalytic amplification, charge transfer and near-infrared optical response. Bibliometric mapping using VOSviewer (VOS: visualization of similarities) is employed to evaluate thematic connectivity among AI/ML-assisted biosensing, cancer biomarker detection, ZnS/CuS-related nanomaterials and diagnostic signal interpretation. The exploratory bibliometric findings suggest that ZnS/CuS-specific research is less visibly represented within the broader computational and diagnostic biosensing landscape. Finally, the study outlines analytical benchmarking requirements, matrix-aware validation, material and bio interface challenges, regulatory considerations and future directions for developing clinically relevant AI-integrated ZnS/CuS biosensing platforms.",
