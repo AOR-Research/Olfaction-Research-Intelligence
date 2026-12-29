@@ -1,5 +1,41 @@
 [
   {
+    "pmid": "43252941",
+    "title": "OLFR2: An Olfactory Receptor With a Nose for Cardiac Inflammation.",
+    "abstract": "",
+    "journal": "JACC. Basic to translational science",
+    "publication_date": "2026 Dec",
+    "authors": "Lutgens E, Atzler D",
+    "doi": "10.1016/j.jacbts.2026.101758",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43252941/",
+    "discovered_at": "2026-12-29T22:58:12.144327+00:00",
+    "discovered_at_display": "30 Dec 2026, 04:28 AM IST"
+  },
+  {
+    "pmid": "43252873",
+    "title": "The olfactory organ of the swordfish, Xiphias gladius (Xiphiidae, Teleostei): Gross morphology of the nasal chamber and both ultrastructural characterization and topographic distribution of olfactory receptor neurons.",
+    "abstract": "The swordfish, Xiphias gladius, is an iconic pelagic predator that inhabits the mesopelagic zone during the day, where it hunts prey under dim light conditions. However, almost nothing is known about its olfactory system. The gross morphology and fine structure of the swordfish olfactory organ were investigated using fine dissection, light microscopy and both scanning and transmission electron microscopy, and compared with those of other teleosts within a phylogenetic framework. The incurrent nostril of swordfish is surrounded by a forward-facing funnel-like flap, whereas the large excurrent nostril lies dorso-caudal to it. No ventilatory sac was observed. The olfactory organ is circular with about 34 lamellae radiating from a short midline raphe. The olfactory sensory epithelium (mean area of 4.4 mm",
+    "journal": "Anatomical record (Hoboken, N.J. : 2007)",
+    "publication_date": "2026 Dec 29",
+    "authors": "Ha MH, Pepperell J, Holmes BJ, Kerr CC, Chapuis L et al.",
+    "doi": "10.1002/ar.70439",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43252873/",
+    "discovered_at": "2026-12-29T22:58:12.144327+00:00",
+    "discovered_at_display": "30 Dec 2026, 04:28 AM IST"
+  },
+  {
+    "pmid": "43252557",
+    "title": "Ho Doping-Induced Amorphous/Crystalline Heterophase Interfaces in Fe3O4 Enabling Enhanced Triethylamine Environmental Detection.",
+    "abstract": "Triethylamine (TEA) is a typical volatile organic compound, and its rapid detection is important for industrial safety, environmental monitoring and health protection. However, conventional metal oxide sensing materials still suffer from low response and high operating temperatures. In this work, Ho doping was used to regulate the crystal structure of Fe3O4 and induce its amorphization, successfully constructing an amorphous/crystalline heterophase material (3% Ho-Fe3O4). Ho doping can enhance the dipole polarization induced by TEA adsorption, resulting in a greater change in the dielectric constant of the material. XPS and BET characterizations confirm that 3% Ho-Fe3O4 possesses more active sites than Fe3O4, allowing more triethylamine to participate in surface reactions. Furthermore, DFT calculations demonstrate stronger interfacial interactions between TEA and 3%Ho-Fe3O4. According to the small polaron hopping conduction model, these factors collectively contribute to a significant change in the electrical conductivity of the material upon exposure to TEA, resulting in enhanced gas-sensing performance. Finally, the 3% Ho-Fe3O4 sensor shows the best gas-sensing performance. The optimal operating temperature decreases from 200 °C to 160 °C, and the response time is shortened. This study provides both experimental and theoretical support for the design of materials for hazardous gas monitoring.",
+    "journal": "Inorganic chemistry",
+    "publication_date": "2026 Dec 29",
+    "authors": "Zhao L, Cao X, Li K, Meng X, Chen B et al.",
+    "doi": "10.1021/acs.inorgchem.6c05757",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43252557/",
+    "discovered_at": "2026-12-29T22:58:12.144327+00:00",
+    "discovered_at_display": "30 Dec 2026, 04:28 AM IST"
+  },
+  {
     "pmid": "43248874",
     "title": "A dataset of urban air quality and meteorological observations from Tashkent, Uzbekistan (February-September 2024).",
     "abstract": "This data article describes a time-resolved urban air quality and meteorological dataset collected outdoors at the National Research University \"TIIAME\" in Tashkent, Uzbekistan. Measurements were acquired using a Henan Oceanus AQM-09 ambient air quality monitoring system installed approximately 3 m above ground level. The monitoring system records gaseous pollutants, particulate matter and meteorological variables and internally provides approximately 30-min average values. The deposited dataset contains 9,546 timestamped observations collected from 26 February 2024 to 18 September 2024. Variables include carbon monoxide (CO), nitrogen dioxide (NO2), ozone (O3), sulfur dioxide (SO2), particulate matter (PM2.5 and PM10), total suspended particles (TSP), total volatile organic compounds (TVOC), air temperature, relative humidity, wind speed and wind direction. Individual sensor outputs were originally exported as parameter-specific CSV files and were consolidated by timestamp into one tabular CSV file for publication. No post-export imputation, interpolation, smoothing, normalization or outlier removal was applied. The median interval between consecutive observations is 30 min and the approximate temporal completeness over the observation period is 96.94%. The dataset can support reproducible air-quality characterization, multivariate time-series modelling, forecasting, anomaly detection, sensor-data quality assessment and comparison with other urban monitoring datasets. The data are openly available in Mendeley Data under DOI 10.17632/nmpz7jds4f.3.",
