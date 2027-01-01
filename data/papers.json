@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43264163",
+    "title": "OR6A2 is expressed in an atherosclerosis-associated monocyte-derived macrophage subset with a lipid-handling phenotype.",
+    "abstract": "Atherosclerosis (AS) is a chronic inflammatory disease characterized by the accumulation of cholesterol-laden 'foamy' macrophages within the arterial intima, resulting in cerebrovascular disease, particularly ischemic stroke when major intracranial arteries are affected. Olfactory receptor 6A2 (OR6A2), which is expressed by plaque macrophages, may influence atherosclerotic pathogenesis. However, it remains unclear whether OR6A2 is involved in the lipid metabolism of macrophages during atherosclerosis. To explore OR6A2 expression and metabolic characteristics of subgroups of human monocyte-derived macrophages and analyze plasma metabolites of patients with AS versus healthy controls to reveal the role of OR6A2 in the lipid metabolism of AS. Integrative single-cell transcriptomic and plasma metabolomic profiling were used to correlate OR6A2 expression with metabolic characteristics in macrophage subpopulations, and links with lipid metabolism were assessed in an OR6A2-expressing subpopulations of human monocyte-derived macrophages were delineated, and a metabolically distinct subset, Mac_c5_MZB1, with aberrant lipid-handling properties was identified. Mac_c5_MZB1 was the only subcluster to express OR6A2 and represented a higher proportion of the macrophage population in patients with AS than in controls. OR6A2 may influence the lipid excretion process of macrophages by regulating the adenosine/A2A receptor. OR6A2 is expressed in an atherosclerosis-associated monocyte-derived macrophage subset with a lipid-handling phenotype. OR6A2 may link adenosine receptor signaling to dysregulated lipid metabolism in AS and may be a potential therapeutic target.",
+    "journal": "Frontiers in cardiovascular medicine",
+    "publication_date": "2026",
+    "authors": "Yao Q, Shen X, Lin D, Yao D, Meng L et al.",
+    "doi": "10.3389/fcvm.2026.2018603",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43264163/",
+    "discovered_at": "2027-01-01T14:17:38.762204+00:00",
+    "discovered_at_display": "01 Jan 2027, 07:47 PM IST"
+  },
+  {
+    "pmid": "43262723",
+    "title": "Smart closed-loop bioelectronic system for volatile organic compound-guided ozone therapy in bacterially infected wounds.",
+    "abstract": "Bacterially infected wounds remain a major clinical challenge, as persistent bacterial burden prolongs inflammation, disrupts tissue repair, and delays wound closure. Conventional wound therapies provide limited infection control and incomplete tissue recovery, highlighting the need for treatment strategies that can better address both microbial burden and wound repair. Advanced wound-care approaches addressing these needs have therefore gained interest, with ozone therapy emerging as a non-antibiotic strategy for reducing bacterial burden and supporting wound repair. However, ozone treatment without real-time state guidance may continue unnecessarily and excessive oxidative exposure may impair healing. To overcome this challenge, a smart closed-loop bioelectronic system was developed, combining wound volatile organic compound (VOC) sensing using an electronic nose (e-nose) with machine-learning-guided responsive ozone delivery for infection-guided treatment. The platform pairs healthy-skin reference and wound patches with a reusable integrated e-nose and ozone-delivery unit enabling anomaly-based pattern recognition to compare VOC profiles and classify bacterial burden state and activate therapy above an operational 4-log",
+    "journal": "Biosensors & bioelectronics",
+    "publication_date": "2026 Dec 18",
+    "authors": "Krishnakumar A, Rana MM, Gallina NLF, Sarnaik D, Lehto J et al.",
+    "doi": "10.1016/j.bios.2026.119515",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43262723/",
+    "discovered_at": "2027-01-01T14:17:38.762204+00:00",
+    "discovered_at_display": "01 Jan 2027, 07:47 PM IST"
+  },
+  {
     "pmid": "43260738",
     "title": "Effects of drying conditions on the odor characteristics of",
     "abstract": "Drying is essential for preserving",
