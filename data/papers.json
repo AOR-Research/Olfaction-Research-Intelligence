@@ -1,5 +1,29 @@
 [
   {
+    "pmid": "43264911",
+    "title": "Side-chain length influences caramel-like flavor potency and olfactory receptor selectivity in hydroxypyranone and hydroxycyclopentenone homologues.",
+    "abstract": "Caramel-like flavor is a key desirable attribute in thermally processed foods, to which maltol and related homologues are major contributors. However, the impact of side-chain elongation on their flavor potency and receptor recognition remains poorly understood. Using the maltol/ethyl maltol and methyl cyclopentenolone (MCP)/ethyl cyclopentenolone (ECP) pairs as models, we integrated sensory evaluation, cellular assays, and computational simulations to investigate this structure-activity relationship. Sensory analysis revealed that the ethyl homologues exhibited significantly lower olfactory detection thresholds than their methyl counterparts (ethyl maltol: 0.32 μg/mL vs. maltol: 5.38 μg/mL; ECP: 0.55 μg/mL vs. MCP: 1.733 μg/mL). In cAMP assays, both OR5M3 and OR8D1 responded exclusively to the ethyl-substituted ligands, suggesting a distinct selectivity based on side-chain length. Computational simulations showed that ethyl substitution formed more persistent hydrogen-bond networks and extensive hydrophobic contacts. Furthermore, MM-PBSA calculations revealed that the enhanced binding energies of the ethyl homologues were driven by different energetic contributions, such as electrostatic interactions, van der Waals forces, and desolvation penalties, which varied depending on the specific ligand-receptor complex. These findings indicate that, within the examined homologue pairs, carbon chain elongation is associated with enhanced detection sensitivity and selective receptor activation, providing mechanistic insights into the structure-activity relationships of these specific caramel-like compounds.",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Wang J, Wu J, Ou J, Lai Y, Yang W et al.",
+    "doi": "10.1021/acs.jpcb.1c09424",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43264911/",
+    "discovered_at": "2027-01-01T23:04:51.042376+00:00",
+    "discovered_at_display": "02 Jan 2027, 04:34 AM IST"
+  },
+  {
+    "pmid": "43264882",
+    "title": "Volatile organic compounds and flavor properties of fermented fresh goji berry (",
+    "abstract": "The volatile organic compounds (VOCs) and flavor characteristics of fresh goji berry pulp fermented with three commercial probiotic strains,",
+    "journal": "Food chemistry: X",
+    "publication_date": "2027 Jan",
+    "authors": "Lu L, Zhang S, Zhang L, Mi J, Wang Z et al.",
+    "doi": "10.3390/microorganisms13061272",
+    "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43264882/",
+    "discovered_at": "2027-01-01T23:04:51.042376+00:00",
+    "discovered_at_display": "02 Jan 2027, 04:34 AM IST"
+  },
+  {
     "pmid": "43264163",
     "title": "OR6A2 is expressed in an atherosclerosis-associated monocyte-derived macrophage subset with a lipid-handling phenotype.",
     "abstract": "Atherosclerosis (AS) is a chronic inflammatory disease characterized by the accumulation of cholesterol-laden 'foamy' macrophages within the arterial intima, resulting in cerebrovascular disease, particularly ischemic stroke when major intracranial arteries are affected. Olfactory receptor 6A2 (OR6A2), which is expressed by plaque macrophages, may influence atherosclerotic pathogenesis. However, it remains unclear whether OR6A2 is involved in the lipid metabolism of macrophages during atherosclerosis. To explore OR6A2 expression and metabolic characteristics of subgroups of human monocyte-derived macrophages and analyze plasma metabolites of patients with AS versus healthy controls to reveal the role of OR6A2 in the lipid metabolism of AS. Integrative single-cell transcriptomic and plasma metabolomic profiling were used to correlate OR6A2 expression with metabolic characteristics in macrophage subpopulations, and links with lipid metabolism were assessed in an OR6A2-expressing subpopulations of human monocyte-derived macrophages were delineated, and a metabolically distinct subset, Mac_c5_MZB1, with aberrant lipid-handling properties was identified. Mac_c5_MZB1 was the only subcluster to express OR6A2 and represented a higher proportion of the macrophage population in patients with AS than in controls. OR6A2 may influence the lipid excretion process of macrophages by regulating the adenosine/A2A receptor. OR6A2 is expressed in an atherosclerosis-associated monocyte-derived macrophage subset with a lipid-handling phenotype. OR6A2 may link adenosine receptor signaling to dysregulated lipid metabolism in AS and may be a potential therapeutic target.",
